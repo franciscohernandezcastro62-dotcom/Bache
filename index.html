@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Reportar Bache</title>
+
+  <style>
+    html, body {
+      height: 100%;
+      margin: 0;
+      background-color: #000;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* Fuente digital tipo reloj LED */
+    @font-face {
+      font-family: 'DS-Digital';
+      src: url('https://fonts.cdnfonts.com/s/16468/DS-DIGIB.woff') format('woff');
+      font-weight: bold;
+    }
+
+    .text {
+      font-family: 'DS-Digital', monospace;
+      font-size: 120px;
+      color: #ff0000;
+      text-shadow:
+        0 0 10px #ff0000,
+        0 0 20px #ff0000,
+        0 0 40px #ff0000,
+        0 0 80px #ff0000;
+      cursor: pointer;
+      user-select: none;
+      text-align: center;
+      transition: transform 0.2s ease, text-shadow 0.3s ease;
+    }
+
+    .text:hover {
+      transform: scale(1.05);
+      text-shadow:
+        0 0 20px #ff0000,
+        0 0 40px #ff0000,
+        0 0 80px #ff0000,
+        0 0 120px #ff0000;
+    }
+
+    @media (max-width: 600px) {
+      .text { font-size: 70px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="text" id="bache" title="Haz clic para reportar un bache">REPORTAR BACHE</div>
+
+  <script>
+    document.getElementById('bache').addEventListener('click', () => {
+      window.open('https://gobiernoabierto.pueblacapital.gob.mx/avisos-de-privacidad/secretaria-de-movilidad-infraestructura/item/7416-reportes-de-bacheo', '_blank');
+    });
+  </script>
+</body>
+</html>
